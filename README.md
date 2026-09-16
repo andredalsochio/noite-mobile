@@ -1,127 +1,65 @@
-# 🍺 Bar Boss Mobile
+# Bar Boss — Gestão de bares
 
-**Aplicativo Flutter para gerenciamento de agenda de bares e eventos**
+Aplicativo mobile em Flutter para proprietários de bares organizarem estabelecimentos, eventos, atrações e promoções.
 
-Um aplicativo móvel completo desenvolvido em Flutter que permite aos proprietários de bares gerenciar seus eventos, atrações e promoções de forma eficiente.
+## Visão geral
 
-## 📱 Funcionalidades
+O Bar Boss centraliza a agenda e a operação de eventos de um estabelecimento em uma experiência mobile. O projeto combina autenticação, formulários de cadastro, navegação entre módulos e suporte a uso offline.
 
-- **Autenticação completa** com Clerk (Google, Apple, Facebook, Email)
-- **Cadastro de estabelecimentos** com validação de CNPJ e CEP
-- **Gerenciamento de eventos** com datas, atrações e promoções
-- **Interface responsiva** para iOS e Android
-- **Sincronização offline** com Drift + Firebase
-- **Validação em tempo real** de formulários
+## Destaques
 
-## 🏗️ Arquitetura
+- Autenticação com Clerk e provedores sociais.
+- Cadastro de estabelecimentos com validações de CNPJ e CEP.
+- Gestão de eventos, atrações e promoções.
+- Interface responsiva para iOS e Android.
+- Persistência local com Drift para apoiar o uso offline.
+- Sincronização com Firebase.
+- Arquitetura organizada no padrão MVVM.
 
-O projeto segue o padrão **MVVM (Model-View-ViewModel)** com as seguintes camadas:
+## Stack
 
-```
-lib/
-├── app/
-│   ├── core/                 # Componentes compartilhados
-│   │   ├── constants/        # Strings, cores, rotas
-│   │   ├── utils/            # Validadores, formatadores
-│   │   └── widgets/          # Componentes UI reutilizáveis
-│   ├── modules/              # Módulos da aplicação
-│   │   ├── auth/             # Autenticação
-│   │   ├── register_bar/     # Cadastro de estabelecimento
-│   │   ├── events/           # Gerenciamento de eventos
-│   │   └── home/             # Tela inicial
-│   └── app_widget.dart       # Configuração da aplicação
-└── main.dart                 # Ponto de entrada
-```
+- Flutter
+- Dart
+- Firebase Firestore, Analytics e Crashlytics
+- Clerk
+- Provider
+- GoRouter
+- Drift
 
-## 🛠️ Tecnologias
+## Como executar
 
-- **Flutter** 3.16+ / **Dart** 3.7+
-- **Firebase** (Firestore, Analytics, Crashlytics)
-- **Clerk** para autenticação
-- **Provider** para gerenciamento de estado
-- **GoRouter** para navegação
-- **Drift** para persistência local
-- **Form validation** em tempo real
+O aplicativo Flutter fica no diretório `bar_boss_mobile/`.
 
-## 🚀 Setup do Projeto
-
-### Pré-requisitos
-
-- Flutter SDK 3.16+
-- Dart SDK 3.7+
-- Xcode (para iOS)
-- Android Studio (para Android)
-- Conta Firebase
-- Conta Clerk
-
-### Instalação
-
-1. **Clone o repositório**
-```bash
-git clone https://github.com/seu-usuario/bar-boss-mobile.git
-cd bar-boss-mobile
-```
-
-2. **Instale as dependências**
 ```bash
 cd bar_boss_mobile
 flutter pub get
-```
-
-3. **Configure o Firebase**
-   - Crie um projeto no [Firebase Console](https://console.firebase.google.com)
-   - Adicione os apps iOS e Android
-   - Baixe os arquivos de configuração:
-     - `google-services.json` → `android/app/`
-     - `GoogleService-Info.plist` → `ios/Runner/`
-   - Execute: `flutterfire configure`
-
-4. **Configure o Clerk**
-   - Crie uma conta em [Clerk.dev](https://clerk.dev)
-   - Configure os provedores de autenticação
-   - Adicione as chaves no arquivo de configuração
-
-5. **Execute o projeto**
-```bash
 flutter run
 ```
 
-## 📋 Estratégia de Branches
-
-- **`main`** - Código de produção
-- **`develop`** - Branch de integração
-- **`feature/*`** - Features específicas:
-  - `feature/auth` - Autenticação
-  - `feature/register-bar` - Cadastro de estabelecimento
-  - `feature/events` - Gerenciamento de eventos
-
-## 🧪 Testes
+Para executar os testes:
 
 ```bash
-# Executar todos os testes
 flutter test
-
-# Executar testes com coverage
 flutter test --coverage
 ```
 
-## 📱 Plataformas Suportadas
+Configure os serviços do Firebase e do Clerk nos ambientes iOS e Android antes de executar o app. Nunca versionar credenciais.
 
-- **iOS** 12.0+
-- **Android** API 21+ (Android 5.0+)
+## Estrutura
 
-## 🤝 Contribuição
+```text
+bar_boss_mobile/
+└── lib/
+    └── app/
+        ├── core/          # Constantes, utilitários e widgets
+        └── modules/       # Auth, cadastro, eventos e home
+```
 
-1. Faça um fork do projeto
-2. Crie uma branch para sua feature (`git checkout -b feature/nova-feature`)
-3. Commit suas mudanças (`git commit -m 'feat: adiciona nova feature'`)
-4. Push para a branch (`git push origin feature/nova-feature`)
-5. Abra um Pull Request
+## Plataformas
 
-## 📄 Licença
+- iOS 12+
+- Android API 21+
 
-Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
+## Contexto
 
----
-
-**Desenvolvido com ❤️ usando Flutter**
+Projeto público de portfólio focado em desenvolvimento mobile, arquitetura de produto e experiências que continuam úteis mesmo com conectividade limitada.
