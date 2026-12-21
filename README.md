@@ -1,34 +1,30 @@
-# Bar Boss — Gestão de bares
+# Bar Boss
 
-Aplicativo mobile em Flutter para proprietários de bares organizarem estabelecimentos, eventos, atrações e promoções.
+A Flutter app that helps bar owners manage venues, events, entertainment and promotions, even with limited connectivity.
 
-## Visão geral
+## Overview
 
-O Bar Boss centraliza a agenda e a operação de eventos de um estabelecimento em uma experiência mobile. O projeto combina autenticação, formulários de cadastro, navegação entre módulos e suporte a uso offline.
+Bar Boss brings a venue’s event calendar and day-to-day planning into one mobile app. Owners can sign in, register a venue and manage its schedule from iOS or Android.
 
-## Destaques
+## Features
 
-- Autenticação com Clerk e provedores sociais.
-- Cadastro de estabelecimentos com validações de CNPJ e CEP.
-- Gestão de eventos, atrações e promoções.
-- Interface responsiva para iOS e Android.
-- Persistência local com Drift para apoiar o uso offline.
-- Sincronização com Firebase.
-- Arquitetura organizada no padrão MVVM.
+- Sign in with Clerk or a social account.
+- Register venues with validation for Brazilian business tax IDs (CNPJ) and postal codes (CEP).
+- Manage events, performers and promotions.
+- Work offline with local storage in Drift and sync data with Firebase.
 
-## Stack
+## Tech stack
 
-- Flutter
-- Dart
-- Firebase Firestore, Analytics e Crashlytics
-- Clerk
-- Provider
-- GoRouter
+- Flutter and Dart
+- Cloud Firestore, Firebase Analytics and Crashlytics
+- Clerk, Provider and GoRouter
 - Drift
 
-## Como executar
+## Getting started
 
-O aplicativo Flutter fica no diretório `bar_boss_mobile/`.
+Configure Firebase and Clerk for iOS and Android before running the app. Never commit credentials.
+
+Run these commands from the repository root.
 
 ```bash
 cd bar_boss_mobile
@@ -36,30 +32,28 @@ flutter pub get
 flutter run
 ```
 
-Para executar os testes:
+Run the tests from the same `bar_boss_mobile/` directory.
 
 ```bash
 flutter test
 flutter test --coverage
 ```
 
-Configure os serviços do Firebase e do Clerk nos ambientes iOS e Android antes de executar o app. Nunca versionar credenciais.
-
-## Estrutura
+## Project structure
 
 ```text
 bar_boss_mobile/
 └── lib/
     └── app/
-        ├── core/          # Constantes, utilitários e widgets
-        └── modules/       # Auth, cadastro, eventos e home
+        ├── core/       # Constants, utilities and shared widgets
+        └── modules/    # Authentication, registration, events and home
 ```
 
-## Plataformas
+## Supported platforms
 
 - iOS 12+
 - Android API 21+
 
-## Contexto
+## Design notes
 
-Projeto público de portfólio focado em desenvolvimento mobile, arquitetura de produto e experiências que continuam úteis mesmo com conectividade limitada.
+Bar Boss uses the Model–View–ViewModel (MVVM) pattern to separate the interface from application logic. Local storage lets owners keep working when the network is unreliable.
