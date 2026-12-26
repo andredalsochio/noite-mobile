@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 40 40">
+  <defs>
+    <linearGradient id="dusk" x2="0.8" y2="1">
+      <stop stop-color="#ffda8d"/>
+      <stop offset="1" stop-color="#ff709e"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#dusk)" d="M19 2a15 15 0 0 0 18 22A17.8 17.8 0 1 1 19 2M29 1c1 6.5 2.5 8 9 9-6.5 1-8 2.5-9 9-1-6.5-2.5-8-9-9 6.5-1 8-2.5 9-9"/>
+</svg>
