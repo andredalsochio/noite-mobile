@@ -1,6 +1,6 @@
-# Bar Boss
+# ![](docs/noite.svg) Noitê
 
-A Flutter app for bar owners to register a venue and manage its event calendar. Each event brings together a date, performers, promotional details and VIP access settings.
+Noitê helps bar owners plan their event calendar. Select a date to see who’s performing, which promotions are running and whether VIP access is available.
 
 **Flutter · Dart · Provider · GoRouter · Cloud Firestore · Clerk**
 
@@ -8,7 +8,7 @@ A Flutter app for bar owners to register a venue and manage its event calendar. 
 
 ## What is in this version?
 
-This guide covers the `main` branch. The separate [develop branch](https://github.com/andredalsochio/bar-boss-mobile/tree/develop) uses the name **Agenda de Boteco** and a different authentication flow.
+This guide covers the `main` branch. The separate [develop branch](https://github.com/andredalsochio/noite-mobile/tree/develop) uses the name **Agenda de Boteco** and a different authentication flow.
 
 - **Venue registration** collects contact details and a Brazilian business tax ID (CNPJ), then looks up an address using the postal code (CEP).
 - **Event planning** groups performers, promotions and VIP availability by date.
